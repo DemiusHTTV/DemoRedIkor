@@ -6,7 +6,8 @@
   "scripts": {
     "prepare": "husky install",
     "lint": "eslint . --ext .js,.jsx,.ts,.tsx --no-error-on-unmatched-pattern",
-    "format": "prettier --write ."
+    "format": "prettier --write .",
+    "dev": "node scripts/dev-server.js"
   },
   "keywords": [],
   "author": "",
